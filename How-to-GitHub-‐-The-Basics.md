@@ -2,7 +2,7 @@ GitHub isn't just for software developers—it’s a powerful tool for **collabo
 
 ---
 
-## ✅ Why Use GitHub in Psychology Research?
+## Why Use GitHub in Psychology Research?
 
 - **Version Control**  
   Track changes to code, data analysis scripts, or even manuscripts over time—never lose work again.
@@ -19,19 +19,19 @@ GitHub isn't just for software developers—it’s a powerful tool for **collabo
 - **Backup**  
   Your work is stored in the cloud and backed up in GitHub’s version history.
 
-## 🚀 Step 1: Getting Started
+## Step 1: Getting Started
 
 1. Go to [https://github.com](https://github.com) and **sign in** or **create an account**.
 2. Ask a lab member to add you to the Brognition Organization. Right now, Sydney has permission to do this. 
 
-## 🎨 Step 2: Create a New Project Repository
+## Step 2: Create a New Project Repository
 
 1. Name your repository (e.g., `EEG-attention-study`).
 2. (Optional) Add a description and choose **public** or **private**.
 3. Check **"Initialize this repository with a README"** if you want a starting file.
 4. Click **"Create repository"**.
 
-## 💻 Step 3: Clone the Repository to Your Computer
+## Step 3: Clone the Repository to Your Computer
 
 1. Go to your new repository on GitHub.
 2. Click the green **"Code"** button and copy the HTTPS link.
@@ -45,7 +45,7 @@ GitHub isn't just for software developers—it’s a powerful tool for **collabo
 
 ---
 
-## ✍️ Step 4: Make Changes and Track Them
+## Step 4: Make Changes and Track Them
 
 After editing files (e.g. `.py`, `.R`, `.ipynb`, `.md`, etc.):
 1. Check what's changed: 
@@ -65,7 +65,7 @@ After editing files (e.g. `.py`, `.R`, `.ipynb`, `.md`, etc.):
    ```bash
    git push 
    ```
-## 🔄 Step 5: Pull Updates from Collaborators
+## Step 5: Pull Updates from Collaborators
 
 If others have made changes to the repository: 
    ```bash
@@ -75,7 +75,7 @@ This fetches and merges updates from Github to your local folder:
 
 ---
 
-## 🧩 Bonus Tips
+## Bonus Tips
 
 - **README.md**
    Use this file to describe your project, research questions, and file structure. A well-written README helps collaborators and future-you understand the purpose and layout of the repository.
@@ -101,7 +101,7 @@ When done, you can merge your branch into the main branch via a pull request of 
 
 ---
 
-## 🔁 Summary Git Workflow
+## Summary Git Workflow
 ```bash
 # 1. Clone (only once):
 git clone <repo-url>
@@ -121,7 +121,7 @@ git push
 git pull
 ```
 
-## 🙌 Ready to Reproducibly Collaborate!
+## Ready to Reproducibly Collaborate!
 
 GitHub makes your psychology research more transparent, collaborative, and future-proof. Once you're comfortable with the basics, you can explore:
 
